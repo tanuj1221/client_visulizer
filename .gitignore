@@ -1,0 +1,16 @@
+# Build outputs
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.env
+venv/
+
+# Logs
+*.log
+debug_output.log
